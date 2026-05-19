@@ -1,0 +1,26 @@
+{
+  "Pain_Points": {
+    "title": "发现需求",
+    "subtitle": "看看用户在为什么问题头疼。",
+    "items": [
+      { "title": "Reddit (r/SaaS)", "desc": "看看海外软件付费用户每天在抱怨什么、在求助什么。", "url": "https://www.reddit.com/r/SaaS/" },
+      { "title": "V2EX (奇思妙想)", "desc": "盯紧国内极客用户的日常吐槽，找可以做平替的小切口。", "url": "https://www.v2ex.com/?tab=creative" }
+    ]
+  },
+  "Reverse_Engineering": {
+    "title": "拆解架构",
+    "subtitle": "看看别人是怎么把东西做出来的。",
+    "items": [
+      { "title": "GitHub 精准搜索", "desc": "带上具体功能关键词定向搜高 Star 成品，让 AI 参考其核心文件逻辑。", "url": "https://github.com/search" },
+      { "title": "Wappalyzer", "desc": "直接探测目标网站的技术栈，看它用了什么前端和 AI 接口。", "url": "https://www.wappalyzer.com" }
+    ]
+  },
+  "Launchpad": {
+    "title": "发布验证",
+    "subtitle": "做好的产品雏形，扔到这里测试市场反应。",
+    "items": [
+      { "title": "Product Hunt", "desc": "观察全球每天上线的最新产品，参考其文案和落地页设计。", "url": "https://www.producthunt.com" },
+      { "title": "少数派 Matrix", "desc": "国内软硬件及 AI 爱好者聚集地，适合发初版收集真实反馈。", "url": "https://sspai.com" }
+    ]
+  }
+}
