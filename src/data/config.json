@@ -12,7 +12,7 @@
     "subtitle": "看看别人是怎么把东西做出来的。",
     "items": [
       { "title": "GitHub 精准搜索", "desc": "带上具体功能关键词定向搜高 Star 成品，让 AI 参考其核心文件逻辑。", "url": "https://github.com/search" },
-      { "title": "Wappalyzer", "desc": "直接探测目标网站的技术栈，看它用了什么前端和 AI 接口。", "url": "https://www.wappalyzer.com" }
+      { "title": "Wappalyzer 插件", "desc": "安装后在浏览器工具栏一键点击，直接探测当前网站的技术栈与 AI 接口。", "url": "https://www.wappalyzer.com/apps/" }
     ]
   },
   "Launchpad": {
